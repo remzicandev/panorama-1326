@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kronolojik Sergi Alanı | Panorama 1326</title>
+<meta name="claude:search" content="Bir müzenin tablo galerisinde tarayıcıdan yürünen üç boyutlu sanal tur. Ziyaretçi sürükleyerek bakar, zemine dokunarak ilerler, iki tabloya dokununca bilgi paneli açılır. Koyu mermer zemin, gri duvar, turuncu etiketler. Sanal müze, 3B galeri turu.">
+<meta name="description" content="Panorama 1326 Bursa Fetih Müzesi tablo galerisini tarayıcında gez.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-Cwr9uYkB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-9hdMdyX0.css">
+</head>
+<body>
+<canvas id="sahne" tabindex="0" aria-label="Üç boyutlu tablo galerisi. Ok tuşlarıyla yürü, sürükleyerek etrafa bak."></canvas>
+
+<section id="giris" aria-labelledby="baslik">
+  <div class="giris-ic">
+    <img src="./logo.svg" alt="Panorama 1326 Bursa Fetih Müzesi" width="132" height="89">
+    <h1 id="baslik">Kronolojik Sergi Alanı</h1>
+    <p>Ertuğrul Gazi’den II. Murad’a, 16 tabloda kuruluş dönemi.</p>
+    <button id="basla" disabled><span id="basla-yazi">Yükleniyor</span><i id="cubuk"></i></button>
+  </div>
+</section>
+
+<nav id="eserler" aria-label="Bilgisi açılan tablolar" hidden></nav>
+<p id="ipucu" role="status" hidden></p>
+<button id="tam" class="dugme" hidden aria-label="Tam ekran" title="Tam ekran"><svg viewBox="0 0 20 20"><path d="M3 7.5V3h4.5M12.500 3H17v4.500M17 12.500V17h-4.500M7.500 17H3v-4.500"/></svg></button>
+<button id="etiket" hidden><b></b><span></span></button>
+
+<aside id="panel" role="dialog" aria-labelledby="p-ad" aria-hidden="true" inert>
+  <button id="kapat" class="dugme" aria-label="Kapat" title="Kapat (Esc)"><svg viewBox="0 0 20 20"><path d="M4.500 4.500l11 11M15.500 4.500l-11 11"/></svg></button>
+  <div id="p-ic">
+    <h2 id="p-ad"></h2>
+    <p id="p-yil"></p>
+    <p id="p-alt"></p>
+    <div id="p-metin"></div>
+  </div>
+  <footer><button id="diger"><small>Diğer tablo</small><span></span></button></footer>
+</aside>
+</body>
+</html>
